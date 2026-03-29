@@ -1,6 +1,6 @@
 # PetCare
 
-**Student:** [Your Name Here]
+**Student:** Santiago Bedoya
 
 ## Description
 
